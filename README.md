@@ -27,7 +27,19 @@ I’m especially interested in where AI and machine learning fit into Web3. One 
 
 **My tech stack**
 
-`TypeScript` · `Rust` · `Solidity` · `Node.js` · `React` · `Ethereum`
+<p align="center">
+  <img src="./logo/typescript.svg" width="60" height="60" alt="TypeScript" title="TypeScript" />
+  <img src="./logo/Rust_(programming_language)-Logo.wine.svg" width="60" height="60" alt="Rust" title="Rust" />
+  <img src="./logo/go.svg" width="60" height="60" alt="Go (Golang)" title="Go (Golang)" />
+  <img src="./logo/python.svg" width="60" height="60" alt="Python" title="Python" />
+  <img src="./logo/Solidity-Logo.wine.svg" width="60" height="60" alt="Solidity" title="Solidity" />
+  <img src="./logo/Ethereum-Logo.wine.svg" width="60" height="60" alt="Ethereum" title="Ethereum" />
+  <img src="./logo/Node.js-Logo.wine.svg" width="60" height="60" alt="Node.js" title="Node.js" />
+  <img src="./logo/React_(web_framework)-Logo.wine.svg" width="60" height="60" alt="React" title="React" />
+  <img src="./logo/docker.svg" width="60" height="60" alt="Docker" title="Docker" />
+  <img src="./logo/postgresql.svg" width="60" height="60" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="./logo/redis.svg" width="60" height="60" alt="Redis" title="Redis" />
+</p>
 
 ### 🎯 Current Mission
 
