@@ -1,34 +1,53 @@
-<div align="center">
-  
-### *"The future is decentralized, intelligent, and open-source"*
+<h1 align="center">Confucian-e</h1>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Web3+Developer+%26+AI+Engineer;Building+the+Future+of+DeFi;Smart+Contracts+%26+dApps;AI+Agents+%26+Automation;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
+<p align="center">
+  <strong>AI Engineer &nbsp;·&nbsp; Full-Stack Web3 Developer</strong><br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2600&amp;pause=1800&amp;color=B497FF&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=44&amp;lines=%3E+I+turn+tokens+into+software.;%3E+I+build+AI+agents+and+Web3+apps." width="560" alt="I turn tokens into software. I build AI agents and Web3 apps." />
+</p>
 
-</div>
+<p align="center">
+  <a href="https://tokscale.ai/u/Confucian-e">
+    <img src="https://tokscale.ai/api/embed/Confucian-e/svg?template=orbit&amp;color=purple&amp;graph=1" width="640" alt="Confucian-e on Tokscale — AI token usage, estimated cost, rank and daily activity" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><a href="https://tokscale.ai/u/Confucian-e">Explore my token usage ↗</a> &nbsp;·&nbsp; Costs are estimates based on API pricing.</sub>
+</p>
 
 ## 🌟 Web3 Builder & AI Enthusiast
 
+> *“The future is decentralized, intelligent, and open-source.”*
+
 ### 👨‍💻 About Me
-- 🚀 **Full-Stack Web3 Developer** specializing in blockchain and AI technologies
-- 💡 **Expertise:** Smart Contracts, DeFi, AI/ML, and decentralized applications
-- 🌍 **Mission:** Building innovative solutions that bridge Web3 and artificial intelligence
-- 🎯 **Focus Areas:** AI Agents, Cross-Chain protocols, and DeFi ecosystems
+
+I’m a full-stack Web3 developer and AI engineer. I build decentralized applications for DeFi, from the smart contracts that power a protocol to the interfaces people use to interact with it.
+
+I’m especially interested in where AI and machine learning fit into Web3. One question I keep coming back to is how AI agents can automate tasks across multiple chains while keeping users in control of what they sign.
+
+**My tech stack**
+
+`TypeScript` · `Rust` · `Solidity` · `Node.js` · `React` · `Ethereum`
 
 ### 🎯 Current Mission
-- ⚡ **Building** next-generation Web3 infrastructure
-- 🧠 **Exploring** AI integration in blockchain ecosystems  
-- 🔬 **Research** in DeFi protocols and smart contract optimization
-- 🌐 **Contributing** to open-source Web3 projects
 
-### 🤝 Let's Connect & Collaborate!
-*Always excited to discuss Web3 innovations, AI breakthroughs, and the future of decentralized technology!*
+- ⚡ **Building** Web3 infrastructure for decentralized apps and cross-chain protocols.
+- 🧠 **Exploring** how AI agents can use blockchain data to help people navigate DeFi.
+- 🔬 **Researching** DeFi protocols and ways to reduce gas costs in smart contracts.
+- 🌐 **Contributing** to open-source Web3 projects and learning from other builders.
+
+### 🤝 Let’s Connect & Collaborate
+
+Working on an AI agent, a cross-chain protocol, or a DeFi app? I’d love to compare notes, talk through design decisions, or collaborate on an open-source project.
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Confucian-e&amp;theme=tokyonight" alt="GitHub stars, commits, pull requests, issues and contributions" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Confucian-e&amp;theme=tokyonight" alt="Top languages by repository" />
+</p>
 
-<img height="180em" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Confucian-e&theme=material_palenight" />
-&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Confucian-e&count_private=true&show_icons=true&theme=tokyonight" />
-
-</div>
+<p align="center">
+  <em>Always learning, always building.</em><br />
+  <a href="https://github.com/Confucian-e?tab=repositories">Explore my repositories ↗</a>
+</p>
